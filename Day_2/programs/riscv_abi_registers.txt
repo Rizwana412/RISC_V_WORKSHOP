@@ -1,0 +1,58 @@
+RISC-V RV32I INTEGER REGISTERS AND ABI NAMES
+
+RISC-V RV32I contains 32 integer registers (x0-x31).
+Each register is 32 bits wide.
+
+REGISTER   ABI NAME   PURPOSE
+------------------------------------------------
+x0         zero       Constant zero
+x1         ra         Return address
+x2         sp         Stack pointer
+x3         gp         Global pointer
+x4         tp         Thread pointer
+x5         t0         Temporary register 0
+x6         t1         Temporary register 1
+x7         t2         Temporary register 2
+x8         s0/fp      Saved register / Frame pointer
+x9         s1         Saved register 1
+x10        a0         Argument 0 / Return value
+x11        a1         Argument 1 / Return value
+x12        a2         Argument 2
+x13        a3         Argument 3
+x14        a4         Argument 4
+x15        a5         Argument 5
+x16        a6         Argument 6
+x17        a7         Argument 7
+x18        s2         Saved register 2
+x19        s3         Saved register 3
+x20        s4         Saved register 4
+x21        s5         Saved register 5
+x22        s6         Saved register 6
+x23        s7         Saved register 7
+x24        s8         Saved register 8
+x25        s9         Saved register 9
+x26        s10        Saved register 10
+x27        s11        Saved register 11
+x28        t3         Temporary register 3
+x29        t4         Temporary register 4
+x30        t5         Temporary register 5
+x31        t6         Temporary register 6
+
+REGISTER GROUPS
+------------------------------------------------
+x0       : Zero register
+x1       : Return address
+x2       : Stack pointer
+x3-x4    : Global and thread pointers
+x5-x7    : Temporary registers
+x8-x9    : Saved registers
+x10-x17  : Argument registers
+x18-x27  : Saved registers
+x28-x31  : Temporary registers
+
+IMPORTANT:
+- All 32 integer registers are 32 bits wide in RV32I.
+- x0 always contains zero.
+- a0 and a1 are used for return values.
+- a0-a7 carry function arguments.
+- sp manages the program stack.

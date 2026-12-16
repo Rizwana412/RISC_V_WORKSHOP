@@ -1,0 +1,19 @@
+# Compiled executables
+*.elf
+*.o
+*.out
+
+# Native compiled programs
+Day_1/programs/sum_native
+Day_1/programs/integer_representation
+Day_2/programs/picorv32_sim
+
+# Temporary files
+*.log
+*.tmp
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+Day_2/programs/picorv32_sum.bin

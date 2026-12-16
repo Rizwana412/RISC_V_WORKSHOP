@@ -1,0 +1,76 @@
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x0000000000000000 0x0000000000400000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+
+.text           0x0000000000000000       0x68
+ *(.text.start)
+ .text.start    0x0000000000000000       0x14 /tmp/ccPMFk8M.o
+                0x0000000000000000                _start
+ *(.text*)
+ .text          0x0000000000000014        0x0 /tmp/ccPMFk8M.o
+ .text          0x0000000000000014       0x54 /tmp/ccVtu6m2.o
+                0x0000000000000014                main
+ *(.rodata*)
+
+.rela.dyn       0x0000000000000068        0x0
+ .rela.text.start
+                0x0000000000000068        0x0 /tmp/ccPMFk8M.o
+
+.data           0x0000000000000068        0x0
+ *(.data*)
+ .data          0x0000000000000068        0x0 /tmp/ccPMFk8M.o
+ .data          0x0000000000000068        0x0 /tmp/ccVtu6m2.o
+
+.bss            0x0000000000000068        0x0
+ *(.bss*)
+ .bss           0x0000000000000068        0x0 /tmp/ccPMFk8M.o
+ .bss           0x0000000000000068        0x0 /tmp/ccVtu6m2.o
+ *(COMMON)
+                0x0000000000000070                . = ALIGN (0x10)
+                0x0000000000400000                _stack_top = (ORIGIN (RAM) + LENGTH (RAM))
+LOAD /tmp/ccPMFk8M.o
+LOAD /tmp/ccVtu6m2.o
+OUTPUT(picorv32_sum.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x0000000000000000       0x1c
+ .riscv.attributes
+                0x0000000000000000       0x1a /tmp/ccPMFk8M.o
+ .riscv.attributes
+                0x000000000000001a       0x1c /tmp/ccVtu6m2.o
+
+.comment        0x0000000000000000       0x28
+ .comment       0x0000000000000000       0x28 /tmp/ccVtu6m2.o
+                                         0x29 (size before relaxing)
+
+.debug_line     0x0000000000000000       0xe0
+ .debug_line    0x0000000000000000       0x4b /tmp/ccPMFk8M.o
+ .debug_line    0x000000000000004b       0x95 /tmp/ccVtu6m2.o
+
+.debug_info     0x0000000000000000       0x9b
+ .debug_info    0x0000000000000000       0x26 /tmp/ccPMFk8M.o
+ .debug_info    0x0000000000000026       0x75 /tmp/ccVtu6m2.o
+
+.debug_abbrev   0x0000000000000000       0x76
+ .debug_abbrev  0x0000000000000000       0x14 /tmp/ccPMFk8M.o
+ .debug_abbrev  0x0000000000000014       0x62 /tmp/ccVtu6m2.o
+
+.debug_aranges  0x0000000000000000       0x40
+ .debug_aranges
+                0x0000000000000000       0x20 /tmp/ccPMFk8M.o
+ .debug_aranges
+                0x0000000000000020       0x20 /tmp/ccVtu6m2.o
+
+.debug_str      0x0000000000000000       0xca
+ .debug_str     0x0000000000000000       0x4a /tmp/ccPMFk8M.o
+ .debug_str     0x000000000000004a       0x80 /tmp/ccVtu6m2.o
+                                         0xad (size before relaxing)
+
+.debug_frame    0x0000000000000000       0x2c
+ .debug_frame   0x0000000000000000       0x2c /tmp/ccVtu6m2.o
