@@ -1,0 +1,20 @@
+Day 3 Digital Logic Design - Completed in VM
+
+Module 1 Combinational Logic:
+- Logic gates, half adder, full adder, mux
+- Output depends only on present inputs
+
+Module 2 Sequential Logic:
+- D, JK, T flip-flops, shift register, counter, FSM 101 detector
+- Output depends on present input and previous state, clock is used
+
+Module 3 Pipelined Logic:
+- Pipelined adder, pipelined ALU, 3-stage pipeline (a+b)*c
+- Latency increases, throughput is 1 result per cycle
+
+Module 4 Validity:
+- Valid signal travels with data through pipeline
+- Output trusted only when valid_out = 1
+- Counter increments only when valid = 1
+
+Tools used: Makerchip, TL-Verilog, Verilog, iverilog simulation in VM
