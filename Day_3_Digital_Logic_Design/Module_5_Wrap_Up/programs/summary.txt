@@ -9,7 +9,7 @@ Module 2 Sequential Logic:
 - Output depends on present input and previous state, clock is used
 
 Module 3 Pipelined Logic:
-- Pipelined adder, pipelined ALU, 3-stage pipeline (a+b)*c
+- Pipelined adder, pipelined ALU, 3-stage pipeline (a+b)*2
 - Latency increases, throughput is 1 result per cycle
 
 Module 4 Validity:
