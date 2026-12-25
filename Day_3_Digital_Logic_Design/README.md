@@ -197,3 +197,63 @@ Key learning:
 ## Conclusion
 Combinational, sequential, pipelined and validity concepts were
 implemented and simulated successfully using Verilog and Makerchip.
+
+
+## Makerchip Screenshots
+
+### Module_2_Sequential_Logic
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_135829.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_135842.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_135931.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_135950.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_140026.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_140037.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_140117.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_140129.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_140201.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_140212.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_140245.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_140255.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_140509.png)
+
+![Module_2_Sequential_Logic](Module_2_Sequential_Logic/screenshots/makerchip_140521.png)
+
+### Module_3_Pipelined_Logic
+
+![Module_3_Pipelined_Logic](Module_3_Pipelined_Logic/screenshots/makerchip_141146.png)
+
+![Module_3_Pipelined_Logic](Module_3_Pipelined_Logic/screenshots/makerchip_141153.png)
+
+![Module_3_Pipelined_Logic](Module_3_Pipelined_Logic/screenshots/makerchip_141203.png)
+
+![Module_3_Pipelined_Logic](Module_3_Pipelined_Logic/screenshots/makerchip_141351.png)
+
+![Module_3_Pipelined_Logic](Module_3_Pipelined_Logic/screenshots/makerchip_141403.png)
+
+![Module_3_Pipelined_Logic](Module_3_Pipelined_Logic/screenshots/makerchip_141617.png)
+
+![Module_3_Pipelined_Logic](Module_3_Pipelined_Logic/screenshots/makerchip_141636.png)
+
+### Module_4_Validity
+
+![Module_4_Validity](Module_4_Validity/screenshots/makerchip_141755.png)
+
+![Module_4_Validity](Module_4_Validity/screenshots/makerchip_141805.png)
+
+![Module_4_Validity](Module_4_Validity/screenshots/makerchip_142044.png)
+
+![Module_4_Validity](Module_4_Validity/screenshots/makerchip_142055.png)
+
