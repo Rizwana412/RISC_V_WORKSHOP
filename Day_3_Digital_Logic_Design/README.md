@@ -113,6 +113,15 @@ States represent how much of pattern is matched: no match, 1 matched,
 10 matched, and 101 detected.
 Program: `fsm_101_detector.v`
 
+
+### Module 2 Screenshots
+![D Flip-Flop Output](Module_2_Sequential_Logic/screenshots/d_flipflop_output.png)
+![JK Flip-Flop Output](Module_2_Sequential_Logic/screenshots/jk_flipflop_output.png)
+![T Flip-Flop Output](Module_2_Sequential_Logic/screenshots/t_flipflop_output.png)
+![Shift Register Output](Module_2_Sequential_Logic/screenshots/shift_register_output.png)
+![Counter Output](Module_2_Sequential_Logic/screenshots/counter_output.png)
+![FSM 101 Detector Output](Module_2_Sequential_Logic/screenshots/fsm_101_detector_output.png)
+
 ---
 
 ## Module 3: Pipelined Logic
@@ -138,6 +147,12 @@ Programs: `pipelined_adder.v`, `pipelined_alu.v`,
 Pipelined ALU performs add, subtract, multiply and AND operations
 based on opcode, and gives output after pipeline delay.
 
+
+### Module 3 Screenshots
+![Pipelined Adder Output](Module_3_Pipelined_Logic/screenshots/pipelined_adder_output.png)
+![Pipelined ALU Output](Module_3_Pipelined_Logic/screenshots/pipelined_alu_output.png)
+![3-Stage Pipeline Output](Module_3_Pipelined_Logic/screenshots/pipeline_3stage_output.png)
+
 ---
 
 ## Module 4: Validity
@@ -155,6 +170,11 @@ This saves power and avoids using wrong data.
 Programs: `valid_pipeline.v`, `valid_counter.v`, `validity_makerchip.v`
 
 Valid Counter increments only when valid = 1, otherwise it holds value.
+
+
+### Module 4 Screenshots
+![Valid Pipeline Output](Module_4_Validity/screenshots/valid_pipeline_output.png)
+![Valid Counter Output](Module_4_Validity/screenshots/valid_counter_output.png)
 
 ---
 
