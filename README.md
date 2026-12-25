@@ -1,7 +1,7 @@
 
 # RISC-V Workshop | VSDIAT
 
-A practical two-day workshop on RISC-V architecture, assembly programming, ABI concepts, cross-compilation, simulation, and processor verification.
+A practical three-day workshop on RISC-V architecture, assembly programming, ABI concepts, cross-compilation, simulation, and processor verification.
 
 ## About the Workshop
 
@@ -55,6 +55,21 @@ Topics covered:
 
 **Screenshots:** [Day 2 Screenshots](Day_2/screenshots/)
 
+
+### Day 3: Digital Logic Design with TL-Verilog
+
+Topics covered:
+
+1. Combinational logic in Makerchip.
+2. Sequential logic: flip-flops, counters, and FSM.
+3. Pipelined logic and pipeline stages.
+4. Validity and valid signals in pipelines.
+5. TL-Verilog timing, transactions, and waveform analysis.
+
+**Documentation:** [Day 3 README](Day_3_Digital_Logic_Design/README.md)
+
+**Screenshots:** [Day 3 Makerchip Screenshots](Day_3_Digital_Logic_Design/README.md#makerchip-screenshots)
+
 ## Tools and Technologies
 
 | Tool | Purpose |
@@ -68,6 +83,7 @@ Topics covered:
 | VVP | Verilog simulation |
 | PicoRV32 | RISC-V processor RTL |
 | Verilog | Hardware description and testbench |
+| TL-Verilog / Makerchip | Digital logic design and simulation |
 | C and Assembly | Firmware development |
 
 ## Project Highlight: PicoRV32 Firmware Verification
@@ -112,6 +128,13 @@ RISC_V_WORKSHOP/
 │   ├── programs/
 │   └── screenshots/
 │
+├── Day_3_Digital_Logic_Design/
+│   ├── README.md
+│   ├── Module_1_Combinational_Logic/
+│   ├── Module_2_Sequential_Logic/
+│   ├── Module_3_Pipelined_Logic/
+│   └── Module_4_Validity/
+│
 └── Documentation/
     └── RISC_V_Workshop_Report.pdf
 ```
@@ -134,14 +157,15 @@ After completing the workshop, the following practical skills were developed:
 - ISA simulation and debugging.
 - Verilog RTL simulation.
 - Embedded processor firmware verification.
+- TL-Verilog combinational, sequential, and pipelined logic design in Makerchip.
 
 ## Workshop Conclusion
 
-The two-day workshop provided practical experience in RISC-V software development and hardware verification.
+The three-day workshop provided practical experience in RISC-V software development and hardware verification.
 
 All 15 practical screenshots and the corresponding day-wise documentation are maintained in this repository.
 
 **Workshop:** VSDIAT RISC-V Workshop  
-**Duration:** 2 Days  
+**Duration:** 3 Days  
 **Final CPU Verification:** PASS  
 
